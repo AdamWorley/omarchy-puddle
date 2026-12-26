@@ -1,0 +1,8 @@
+{
+  "notifications.none": "No new",
+  "notifications.new": { "one": "%1 new", "other": "%1 new" },
+  "notifications.quiet": "Silenced",
+  "menu": "Omarchy menu",
+  "collapse": "Collapse sidebar",
+  "expand": "Expand sidebar"
+}

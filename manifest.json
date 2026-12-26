@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "adam.puddle",
+  "name": "Puddle",
+  "version": "0.1.0",
+  "author": "AdamWorley",
+  "description": "A left sidebar with a clock, a workspace minimap, media, notifications and your bar widgets, modelled on Pond Linux",
+  "kinds": ["bar"],
+  "entryPoints": { "bar": "Bar.qml" }
+}
