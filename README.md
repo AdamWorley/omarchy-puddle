@@ -2,6 +2,8 @@
 
 A left sidebar for the [Omarchy](https://omarchy.org) shell, modelled on [Pond Linux](https://github.com/bflycomputer/pond-interface). It is not connected with Pond, and contains none of its code or assets.
 
+![Puddle on the left of a desktop: clock, workspace minimap, media, notifications and bar widgets](screenshots/expanded.png)
+
     omarchy plugin add https://github.com/AdamWorley/omarchy-puddle.git
     omarchy bar use adam.puddle   # turn it on
     omarchy bar reset             # back to the stock bar
@@ -15,6 +17,8 @@ Tried on Omarchy 4.6.3 only. It sits on the left, whatever position the stock ba
 - **Your bar widgets**: everything else in your `shell.json` bar layout.
 
 `omarchy-shell puddle toggle` collapses it, for a key binding.
+
+![Puddle collapsed to a narrow strip of icons](screenshots/collapsed.png)
 
 ## Safety
 
